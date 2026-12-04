@@ -18,6 +18,16 @@ It also demonstrates photo evidence, GeoJSON/CSV import, event history, and repo
 
 This is a frontend MVP. Reports and demo state are stored in the browser. The weather and operational integrations are demonstration-level; a pilot would connect a dispatch API, PostgreSQL/PostGIS, authenticated users, and object storage for photos.
 
+## What is live and what is demo
+
+| Part | Behaviour today |
+| --- | --- |
+| Weather | Fetched live from Open-Meteo |
+| Resident reports | Saved in this browser only |
+| Map assets and counters | Demo values |
+| Model metrics | Stored results on synthetic data, not recalculated in the browser |
+| File import | Reads and counts records, does not store them |
+
 ## Run
 
 Requirements: Node.js 18+ and Python.
